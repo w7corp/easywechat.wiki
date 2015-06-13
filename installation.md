@@ -1,8 +1,8 @@
-## Requirements
+## Environments
 
 - PHP >= 5.3.0
 - [PHP cURL extension](http://php.net/manual/en/book.curl.php)
-- [PHP Mcrypt extension](http://php.net/manual/en/book.mcrypt.php){{fn(optional, required while enable the encrypt transfer feature)}}
+- [PHP Mcrypt extension](http://php.net/manual/en/book.mcrypt.php) optional required while enable the encrypt transfer feature
 
 [Laravel 5 SDK wrapper](https://github.com/overtrue/laravel-wechat)
 
