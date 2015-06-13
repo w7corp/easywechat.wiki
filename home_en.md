@@ -11,8 +11,8 @@
   + [The Wechat Event](wechat_event)
 - Features
   + [User and Group](user_and_group_management_service)
-  + [Hotline Service and Feedback](customer_service_and_message_feedback_service)
-  + [Multi-Hotline Service and Transfer](multi-hotline_service_and_message_transfer_service)
+  + [Hotline Service](customer_service)
+  + [Multi-Hotline Service](multi-hotline_service)
   + [Web Authorization](web_authorization_service)
   + [Template Message](template_message_service)
   + [Menu Interface](menu_customization_service)
