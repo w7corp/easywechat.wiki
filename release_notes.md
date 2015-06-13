@@ -1,14 +1,19 @@
+# 2.1
+## [2.1.0-alpha](https://github.com/overtrue/wechat/tree/2.1.0-alpha)
+- [MOD] Re-structure all of the SDK arguments from plain passed as array passed.
+
+{{note(it doesn't back compatible of the 2.0 serial.)}}
 
 # 2.0
-## 2.0.19
+## [2.0.19](https://github.com/overtrue/wechat/tree/2.0.19)
 
 - [FIX] `Overtrue\Wechat\Staff::delete`, let it works;
 
-## 2.0.18
+## [2.0.18](https://github.com/overtrue/wechat/tree/2.0.18)
 
 - [MOD] `Overtrue\Wechat\Menu`, `view_limited` and `media_id` events supported;
 
-## 2.0.1
+## [2.0.0-alpha](https://github.com/overtrue/wechat/tree/2.0.0-alpha)
 
 - [DEL] Removed `Overtrue\Wechat\Wechat` class;
 - [DEL] Removed `Menu::make()` method，the usage is changed to `new MenuItem($name, $type, $key)` style;
