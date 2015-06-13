@@ -6,7 +6,7 @@
 # 2.0
 ## [2.0.20](https://github.com/overtrue/wechat/tree/2.0.20)
 
-- [FIX] `Wechat\Notice::addTemplate`, typo of the RPC address https://github.com/overtrue/wechat/commit/4e052478301d493018e6d83a29a166d5ed2ee8f1
+- [FIX] `Overtrue\Wechat\Notice::addTemplate`, typo of the RPC address
 
 ## [2.0.19](https://github.com/overtrue/wechat/tree/2.0.19)
 
