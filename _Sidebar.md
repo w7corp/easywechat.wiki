@@ -23,6 +23,7 @@
   + [EN](javascript_sdk)                         [JSSDK](JSSDK)
   + [EN](qrcode_generation_service)              [二维码](二维码)
   + [EN](short_url_service)                      [短链接](短链接)
+  + EN                                           [微信支付](微信支付)
   + [EN](translation_service)                    [语文理解服务](语文理解服务)
   + [EN](statistics_service)                     [数据统计查询服务](数据统计查询服务)
 - 其它                                           
