@@ -19,7 +19,7 @@
   + [EN](menu_customization_service)             [自定义菜单](自定义菜单)
   + [EN](multimedia_resources_mangement_service) [素材管理](素材管理)
   + [EN](wxcard_management_service)              [卡券](卡券)
-  + [EN](store_management_service)               [门店](门店)
+  + [EN](store_management_service)               [门店](门店管理)
   + [EN](javascript_sdk)                         [JSSDK](JSSDK)
   + [EN](qrcode_generation_service)              [二维码](二维码)
   + [EN](short_url_service)                      [短链接](短链接)
