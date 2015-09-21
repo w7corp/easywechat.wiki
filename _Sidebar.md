@@ -51,7 +51,7 @@
   + [中](自定义菜单)         [Menu Interface](menu_customization_service)
   + [中](素材管理)           [Multimedia resources Management](multimedia_resources_mangement_service)
   + [中](卡券)               [Card Management](wxcard_management_service)
-  + [中](门店)               [Store Management](store_management_service)
+  + [中](门店管理)            [Store Management](store_management_service)
   + [中](JSSDK)              [Javascript SDK](javascript_sdk)
   + [中](二维码)             [QR Code Service](qrcode_generation_service)
   + [中](短链接)             [Short URL Service](short_url_service)
