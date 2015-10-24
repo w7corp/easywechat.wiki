@@ -24,6 +24,7 @@
   + [EN](qrcode_generation_service)              [二维码](二维码)
   + [EN](short_url_service)                      [短链接](短链接)
   + EN                                           [微信支付](微信支付)
+  + EN                                           [微信红包](微信红包)
   + [EN](translation_service)                    [语义理解服务](语义理解服务)
   + [EN](statistics_service)                     [数据统计查询服务](数据统计查询服务)
 - 其它                                           
