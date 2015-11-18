@@ -1,6 +1,6 @@
 ## [中文版](home) [English](home_en)
 ### 目录
-- [中](写在前面)
+- [中](写在前面)                                   [写在前面)](写在前面)
 - [EN](release_notes)                            [升级日志](升级日志)
 - [EN](roadmap)                                  [路线图](路线图)
 - 基本使用                                       
@@ -34,7 +34,7 @@
 
 ## [English](home_en) [中文版](home)
 ### Table of Contents
-- [中](写在前面)
+- [中](写在前面)                                   [写在前面)](写在前面)
 - [中](升级日志)             [Release Notes](release_notes)
 - [中](路线图)               [Roadmap](roadmap)
 - General                    
