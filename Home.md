@@ -8,7 +8,7 @@
 
 ## 目录 [English](home_en)
 
-微信 SDK 2.x 文档，不再建议使用 1.x。
+微信 SDK 2.x 文档，[3.0 请看这里](http://easywechat.org/docs/zh-cn/index.html)。
 
 - [写在前面（一定要先看:triumph:）](写在前面)
 - [升级日志](升级日志)
